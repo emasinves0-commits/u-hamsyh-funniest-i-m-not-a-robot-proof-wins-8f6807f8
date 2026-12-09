@@ -6,7 +6,7 @@ const MAX_CHARS = 250;
 const MAX_WORDS = 25;
 
 const ENTRY =
-  "I failed the robot test twice, clicked my own knee in the photo, and still whispered sorry to the screen.";
+  "I failed proving I'm human, so I made toast, burned it, and ate it out of spite.";
 
 function countWords(text: string): number {
   return text.trim().split(/\s+/).filter(Boolean).length;
